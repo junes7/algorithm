@@ -1,0 +1,5 @@
+txt1=input().split()
+txt2=input().split()
+rlt="".join(txt1)
+rlt+="".join(txt2)
+print(rlt)
