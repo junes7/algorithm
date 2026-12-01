@@ -1,2 +1,3 @@
 txt=input()
-print(txt[2:10])
+for i in range(2,10):
+    print(txt[i],end='')
