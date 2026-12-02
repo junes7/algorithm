@@ -1,2 +1,3 @@
 arr=[input() for _ in range(4)]
-print(*arr[::-1],sep='\n')
+for i in range(3,-1,-1):
+    print(arr[i])
