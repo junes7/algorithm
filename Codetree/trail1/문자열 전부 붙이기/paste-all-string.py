@@ -1,3 +1,6 @@
 n=int(input())
 arr=[input() for _ in range(n)]
-print("".join(arr))
+txt=""
+for c in arr:
+    txt+=c
+print(txt)
